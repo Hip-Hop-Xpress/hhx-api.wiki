@@ -2,6 +2,7 @@
 "Variations" hold data regarding past variations on the Hip Hop Xpress. You can view them on the Hip Hop Xpress website [here](https://publish.illinois.edu/hiphopxpress/sample-page/).
 
 ## The Variation object
+Each Variation object holds data in JSON format. **All attributes are required in POST requests, but not in PUT requests** (see more [here](#create-variation)).
 ```json
 {
   "id": 0,
@@ -34,7 +35,8 @@ Name | Type | Restrictions | Description
 `description` | `Array` of `string` | must be non-empty | describes the Variation
 `images` | `Array` of Image `Object`s | must be non-empty, exactly one Image `Object` must have `componentImage` set to `true` | lists all display images for Variation
 
-### The Variation 'Image' object
+## The Variation 'Image' object
+Image description for `images` array in the Variation object. Each field is required when [creating new images.](#add-images)
 ```json
 {
   "url": "https://publish.illinois.edu/.../IPoweredTrailer.jpg",
@@ -42,6 +44,7 @@ Name | Type | Restrictions | Description
   "componentImage": true,
 }
 ```
+### Attributes
 Name | Type | Restrictions | Description
 -|-|-|-
 `url` | `string` | must be a valid URL | points to image of Variation
