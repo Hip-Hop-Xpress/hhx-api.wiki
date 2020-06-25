@@ -1,4 +1,4 @@
-# Variations
+# Variations endpoint
 "Variations" hold data regarding past variations on the Hip Hop Xpress. You can view them on the Hip Hop Xpress website [here](https://publish.illinois.edu/hiphopxpress/sample-page/).
 
 ## The Variation object
@@ -14,19 +14,43 @@
   "images": [
     {
       "url": "https://publish.illinois.edu/.../IPoweredTrailer.jpg",
-      "caption": "",
+      "caption": "The B.E.A.T.S. trailer in action",
       "componentImage": true,
     },
     {
       "url": "https://publish.illinois.edu/.../HipHopXpressSideViewTrailer.jpg",
-      "caption": "",
+      "caption": "A side view of the B.E.A.T.S. trailer",
       "componentImage": false,
     },
   ]
 }
 ```
+### Attributes
+Name | Type | Restrictions | Description
+-|-|-|-
+`id` | `number` | must be unique non-zero integer | unique identifier for Variation
+`name` | `string` | must be non-empty | display name for Variation
+`date` | `string` | must be 4 characters or more | describes the running time of Variation
+`description` | `Array` of `string` | must be non-empty | describes the Variation
+`images` | `Array` of Image `Object`s | must be non-empty, exactly one Image `Object` must have `componentImage` set to `true` | lists all display images for Variation
+
+### The Variation 'Image' object
+```json
+{
+  "url": "https://publish.illinois.edu/.../IPoweredTrailer.jpg",
+  "caption": "",
+  "componentImage": true,
+}
+```
+Name | Type | Restrictions | Description
+-|-|-|-
+`url` | `string` | must be a valid URL | points to image of Variation
+`caption` | `string` | none, can be empty | briefly describes the image
+`componentImage` | `boolean` | exactly one image must have `componentImage` set to `true` | describes whether this image is displayed on its component in the mobile app
 
 ## Endpoints
+
+*This section is a work in progress.* :pick:
 
 ### Overview
 A quick overview of all endpoints related to Variations on the Hip Hop Xpress
@@ -61,7 +85,7 @@ All use cases for the Variations endpoints:
 * [Add images for variation: `POST /v1/variations/:id/images`](#add-images)
 * [Retrieve images for variation: `GET /v1/variations/:id/images`](#retrieve-images)
 * [Add text to variation description: `POST /v1/variations/:id/description`](#add-to-description)
-* [Retrieve variation's description`GET /v1/variations/:id/description`](#retrieve-description)
+* [Retrieve variation's description: `GET /v1/variations/:id/description`](#retrieve-description)
 
 ### Create variation
 

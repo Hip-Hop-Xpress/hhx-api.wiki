@@ -1,4 +1,4 @@
-# Endpoints
+# All Endpoints
 
 Listed here are all the endpoints for the Hip Hop Xpress API.
 
