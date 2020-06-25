@@ -26,4 +26,4 @@ GET /hello-world  // Hello World!
 GET /alive  // The Hip Hop Xpress API is alive!
 ```
 
-[Click here to view all the endpoints!](Endpoints.md)
+[Click here to view all the endpoints!](Endpoints)
