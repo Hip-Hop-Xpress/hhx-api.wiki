@@ -13,8 +13,17 @@ This API has been implemented using [Express.js](https://expressjs.com/) and [Fi
 
 ## Getting started
 
-**Base URL:**
+### Base URL
 ```
-https://us-central1-hhx-api-48896.cloudfunctions.net/app/
+https://us-central1-hhx-api-48896.cloudfunctions.net/app
 ```
 _Note_: This will likely change over the course of development.
+
+### Test endpoints
+Try these endpoints to make sure your connection to the API is working.
+```javascript
+GET /hello-world  // Hello World!
+GET /alive  // The Hip Hop Xpress API is alive!
+```
+
+[Click here to view all the endpoints!](Endpoints.md)
