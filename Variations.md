@@ -107,6 +107,8 @@ All use cases for the Variations endpoints are listed below.
 * [Add text to variation description: `POST /v1/variations/:id/description`](#add-to-description)
 * [Retrieve variation's description: `GET /v1/variations/:id/description`](#retrieve-description)
 
+---
+
 ### Create variation 
 `POST /v1/variations`
 
@@ -117,6 +119,8 @@ A valid [variation object](#the-variation-object) (JSON) with correct attributes
 
 #### Returns
 The variation object as added in the database if successful. If the request body was invalid, details are returned as an array of error objects. Otherwise, an error object returns. 
+
+---
 
 ### Retrieve all variations
 `GET /v1/variations`
@@ -129,6 +133,8 @@ None
 #### Returns
 An array of all variation objects
 
+---
+
 ### Retrieve variation
 `GET /v1/variations/:id`
 
@@ -139,6 +145,8 @@ None
 
 #### Returns
 The variation object with specified `id`
+
+---
 
 ### Update variation
 `PUT /v1/variations/:id`
@@ -151,6 +159,8 @@ A variation object containing only the attributes needing change, and their upda
 #### Returns
 The updated variation object
 
+---
+
 ### Delete variation
 `DELETE /v1/variations/:id`
 
@@ -161,6 +171,8 @@ None
 
 #### Returns
 The variation object that was deleted
+
+---
 
 ### Add images
 `POST /v1/variations/:id/images`
@@ -173,6 +185,8 @@ Either a single image object or an array of image objects in the request body. A
 #### Returns
 The updated images array
 
+---
+
 ### Retrieve images
 `GET /v1/variations/:id/images`
 
@@ -184,6 +198,8 @@ None
 #### Returns
 The images array of variation with specified `id`, or an error object if variation `id` cannot be found
 
+---
+
 ### Add to description
 `POST /v1/variations/:id/description`
 
@@ -194,6 +210,8 @@ Either a single `string` or an array of `string`s in the request body
 
 #### Returns
 The updated description (array of `string`s)t
+
+---
 
 ### Retrieve description
 `GET /v1/variations/:id/description`
