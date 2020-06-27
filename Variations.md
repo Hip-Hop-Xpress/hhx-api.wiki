@@ -93,9 +93,15 @@ All use cases for the Variations endpoints:
 ### Create variation
 You can create a variation by sending a `PUT` request to `/v1/variations` with a [variation object](#the-variation-object) (JSON) as the body. All fields are required, and the `id` must be a unique, non-negative integer.
 
-Parameters | Response
--|-
+#### Parameters
+A valid [variation object](#the-variation-object) (JSON) with correct attributes.
 
+#### Responses
+HTTP Code | Response
+-|-
+`200` | success, returns the variation object as added into the database
+`422` | the request body had invalid attributes
+`500` | a server error occurred
 
 ### Retrieve all variations
 
