@@ -30,12 +30,12 @@ A quick explanation of the table:
 
 Endpoint | Implemented | Tested | Connected to App
 -|-|-|-
-Historical artists | :x: | :x: | :x:
-[Participants](participants) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
+[Historic artists](historic-artists) | :x: | :x: | :x:
+[Participants](participants) | :heavy_check_mark: | :heavy_check_mark: | :x:
 [Variations](variations) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
 [Courses](courses) | :heavy_check_mark: | :heavy_check_mark: | :x:
 [Projects](projects) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
 [Featured artists](featured-artists) | :heavy_check_mark: | :heavy_check_mark: | :x:
-[Updates](updates) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
+[Updates](updates) | :heavy_check_mark: | :heavy_check_mark: | :x:
 [Location](location) | :heavy_check_mark: | :heavy_check_mark: | :x:
 [Social Media](social-media) | :heavy_check_mark: | :heavy_check_mark: | :x:
