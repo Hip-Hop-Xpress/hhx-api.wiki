@@ -23,7 +23,7 @@ The documentation for this endpoint will also be limited.
 ```
 The `lastUpdated` field will be kept in Firebase internally as a Timestamp, but will be converted to a string upon retrieval.
 
-When performing `POST` and `PUT` requests, make sure the header `Content-Type` is set to `text/plain`, and include just the Expo push token as a string in the request body.
+When performing `POST` and `PUT` requests, send the push token in the field as designated in the schema - all other fields will be ignored.
 
 `POST` and `PUT` endpoints will evaluate each push token using methods provided by `expo-server-sdk`. If any requests contain invalid push tokens, they will return errors (of which the format will look like something from [here](errors)).
 
@@ -49,3 +49,22 @@ Given an `id` and a valid push token in the request body, the endpoint will upda
 `DELETE /v1/tokens/:id`
 
 Given an `id`, the endpoint will delete the push token at that `id`.
+
+# Tickets
+Whenever a push notification is sent, it sends back a ticket. These need to be stored to be assessed in case errors occur when sending push notifications.
+
+They will be stored in the following format:
+```json
+{
+  "status": "status of request",
+  "message": "message or null",
+  "details": {
+    "error": "some error code, 'details' can also be null"
+  },
+  "expoPushToken": "the push token if successful",
+  "receiptId": "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX",
+  "created": "kept as Timestamp in Firestore"
+}
+```
+
+#### [Back to top](#tokens-endpoint)
